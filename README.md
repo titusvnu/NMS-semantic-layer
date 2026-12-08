@@ -2,3 +2,6 @@
 
 
 _(Without paying a gazillion dollars for Palantir Foundry)_
+
+
+I'm not sure, but I'll learn
